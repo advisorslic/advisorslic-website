@@ -23,16 +23,12 @@ Official reference: [LIC – Guidelines on Becoming an Agent](https://licindia.i
 
 Use the [official LIC Branch Locator](https://www.licindia.in/branch) to identify a branch convenient to your home or workplace.
 
-Some Delhi branch locations listed in LIC's online directory include:
+Delhi branch location:
 
 | Area | LIC branch / office address |
 |---|---|
 | Connaught Place | Jeevan Prakash Building, 25 K.G. Marg, New Delhi – 110001 |
-| Karol Bagh | 16-A/8, WEA, Karol Bagh, New Delhi – 110005 |
-| Laxmi Nagar | Jeevan Pragati, 16, District Centre, Laxmi Nagar, Delhi – 110092 |
-| Janakpuri | Jeevan Pravah, District Centre, Janakpuri, New Delhi – 110058 |
-| Rohini | C-5-6, Sanjay Market, Sector 2, Rohini, New Delhi – 110085 |
-| Nehru Place | 53/54, Govardhan Building, Nehru Place, New Delhi |
+| Rajendra place | 3rd Floor, Rajendra bhawan, Rajendra Place, New Delhi – 110008 |
 
 Branch details can change. Verify the current address and contact details through the official branch locator before visiting.
 
